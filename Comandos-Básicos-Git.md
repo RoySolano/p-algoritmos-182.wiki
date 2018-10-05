@@ -5,3 +5,4 @@
 * git commit -a -m" "(subir cambios)
 * git push(subir cambio a la nube)
 * [git pull](trabajo en grupo)
+![git bash](https://github.com/RoySolano/p-algoritmos-182/raw/master/images/imagen1.png)
